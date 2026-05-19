@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cantinho do Cookie</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#fff7f4;
+    color:#4b2e2e;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    padding:25px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:#fcb3ad;
+    backdrop-filter:blur(12px);
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:20px;
+    font-weight:600;
+    color:white;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+    position:relative;
+}
+
+nav a::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#ff7b94;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+nav a:hover{
+    color:#ff7b94;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+    padding:180px 20px 100px;
+    background:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("img/tradicional (fundo).webp");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:90px;
+    color:white;
+    font-weight:800;
+    margin-bottom:20px;
+    text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.hero p{
+    color:white;
+    font-size:20px;
+    max-width:700px;
+    margin-bottom:40px;
+}
+
+.botao{
+    padding:18px 45px;
+    background:linear-gradient(45deg,#fcb3ad);
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(255,123,148,0.4);
+}
+
+.botao:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* BANNERS */
+
+.banner{
+    width:100%;
+    padding:100px 10%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.banner:nth-child(even){
+    background:#fff0eb;
+}
+
+.texto{
+    flex:1;
+}
+
+.texto h1{
+    font-size:55px;
+    line-height:65px;
+    margin-bottom:25px;
+    color:#5a2e2e;
+}
+
+.texto p{
+    font-size:19px;
+    line-height:35px;
+    color:#6e4c4c;
+}
+
+.imagem{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.imagem img{
+    width:100%;
+    max-width:420px;
+    transition:0.4s;
+    filter:drop-shadow(0 15px 25px rgba(0,0,0,0.15));
+}
+
+.imagem img:hover{
+    transform:scale(1.08) rotate(2deg);
+}
+
+/* FOOTER */
+
+footer{
+    background:#fcb3ad;
+    color:white;
+    text-align:center;
+    padding:35px;
+    font-size:16px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+    header{
+        padding:20px 30px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:55px;
+    }
+
+    .banner{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .banner:nth-child(even){
+        flex-direction:column;
+    }
+
+    .texto h1{
+        font-size:40px;
+        line-height:50px;
+    }
+
+    .texto p{
+        font-size:17px;
+        line-height:30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍪 Cantinho do Cookie</div>
+
+    <nav>
+        
+        <a href="inicio02.html">Início</a>
+        <a href="Cardapio.html">Cardápio</a>
+        <a href="Sobrenós.html">Sobre nós</a>
+        <a href="Espaçofilme.html">Espaço Filmes</a>
+        <a href="Contato.html">Contato</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <h1>Cantinho do Cookie</h1>
+
+    <p>
+        Os cookies mais deliciosos, recheados e irresistíveis da cidade.
+        Experimente sabores únicos feitos com muito carinho.
+    </p>
+
+    <a href="#" class="botao">🍪 Cookies da Semana</a>
+
+</section>
+
+<!-- COOKIE 1 -->
+
+<section class="banner">
+
+    <div class="texto">
+        <h1>Biscoito de Massa de Bolo</h1>
+
+        <p>
+            Um clássico biscoito fofinho feito com massa de bolo,
+            coberto com glacê de cream cheese e finalizado
+            com confeitos coloridos.
+        </p>
+    </div>
+
+    <div class="imagem">
+        <img src="img projeto/bolinhas-removebg-preview.png" alt="Cookie">
+    </div>
+
+</section>
+
+<!-- COOKIE 2 -->
+
+<section class="banner">
+
+    <div class="imagem">
+        <img src="img projeto/brownie_rosa-removebg-preview.png" alt="Cookie">
+    </div>
+
+    <div class="texto">
+        <h1>Biscoito de Açúcar Rosa</h1>
+
+        <p>
+            Um delicioso biscoito amanteigado coberto com
+            uma camada cremosa de glacê rosa de amêndoas.
+        </p>
+    </div>
+
+</section>
+
+<!-- COOKIE 3 -->
+
+<section class="banner">
+
+    <div class="texto">
+        <h1>Cookies & Cream</h1>
+
+        <p>
+            Cookie macio com recheio de cream cheese,
+            cobertura de baunilha e migalhas crocantes
+            de cookies & cream.
+        </p>
+    </div>
+
+    <div class="imagem">
+        <img src="img projeto/cookies_e_cream_1-removebg-preview.png" alt="Cookie">
+    </div>
+
+</section>
+
+<!-- COOKIE 4 -->
+
+<section class="banner">
+
+    <div class="imagem">
+        <img src="img projeto/geleia-removebg-preview.png" alt="Cookie">
+    </div>
+
+    <div class="texto">
+        <h1>Geleia Vermelha</h1>
+
+        <p>
+            Cookie macio recheado com geleia de frutas vermelhas
+            e cobertura delicada de glacê branco.
+        </p>
+    </div>
+
+</section>
+
+<!-- COOKIE 5 -->
+
+<section class="banner">
+
+    <div class="texto">
+        <h1>Biscoito de Paçoca</h1>
+
+        <p>
+            Massa fofinha com cobertura de doce de leite
+            e finalização crocante de paçoca.
+        </p>
+    </div>
+
+    <div class="imagem">
+        <img src="img projeto/paçoca-removebg-preview.png" alt="Cookie">
+    </div>
+
+</section>
+
+<!-- COOKIE 6 -->
+
+<section class="banner">
+
+    <div class="imagem">
+        <img src="img projeto/geleia_amarela-removebg-preview.png" alt="Cookie">
+    </div>
+
+    <div class="texto">
+        <h1>Geleia de Limão</h1>
+
+        <p>
+            Cookie artesanal com geleia generosa de limão
+            siciliano e toque especial de açúcar mascavo.
+        </p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    © 2026 Cantinho do Cookie • Feito com muito amor e carinho 🍪
+</footer>
+
+</body>
+</html>

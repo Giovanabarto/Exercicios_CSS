@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desadio 04 - Menu Horizontal</title>
+    <style>
+*{
+ margin: 0 auto;
+    padding: 0;
+}
+ .menu{
+ background-color: rgb(50,80,80);
+ width: 100%;
+height: 40px;
+}
+.menu ul{
+    padding: 0;
+    max-width: 500px;
+    text-align: center;
+}
+.menu ul li{
+    background-color: rgb(50, 80, 80);
+    color: rgb(235, 165, 165);
+    float: left;
+    width: 100px;
+    height: 40px;
+    display: inline-block;
+    text-align: center;
+    line-height: 40px;
+    position: relative;
+}
+.menu ul ul{
+    display: none;
+}
+.menu ul li:hover> ul{
+    display: block;
+}
+.menu ul:hover{
+    background-color: bisque;
+}
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <ul>
+        <li> Banana </li>
+        <li> Maça </li>
+        <li> Abacate
+        <ul>
+            <li>Avocado</li>
+            <li>Nacional</li>
+            <li>Importado</li>
+        </ul>
+        </li>
+        <li>Abacaxi</li>
+        </div>
+    
+    </ul>
+</body>
+</html>

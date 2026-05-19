@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cantinho do Cookie</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f6e3e3;
+        color:#3b2a1f;
+    }
+
+    /* HEADER */
+    header{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px 60px;
+        background:#fcb3ad;
+    }
+
+    .logo{
+        font-weight:bold;
+        font-size:18px;
+        display:flex;
+        align-items:center;
+        gap:10px;
+        color: white;
+    }
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    position:relative;
+    padding-bottom:8px;
+}
+
+/* barrinha */
+nav a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#ff6f91;
+    transition:0.3s;
+}
+
+/* animação ao passar o mouse */
+nav a:hover::after{
+    width:100%;
+}
+
+/* página ativa */
+nav a.ativo{
+    color:#ff6f91;
+}
+
+nav a.ativo::after{
+    width:100%;
+}
+    nav a{
+        margin:0 12px;
+        text-decoration:none;
+        color:white;
+        font-size:14px;
+    }
+
+    .btn{
+        background:#3b2a1f;
+        color:#f6e3e3;
+        padding:8px 16px;
+        border-radius:20px;
+        font-size:13px;
+    }
+
+    /* HERO */
+    .hero{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:60px;
+    }
+
+    .hero-text{
+        max-width:50%;
+    }
+
+    .hero-text h4{
+        font-size:12px;
+        letter-spacing:2px;
+        margin-bottom:10px;
+        color:#fcb3ad;
+    }
+
+    .hero-text h1{
+        font-size:36px;
+        margin-bottom:20px;
+    }
+
+    .hero-text h1 span{
+        color:#fcb3ad;
+    }
+
+    .hero-text p{
+        font-size:14px;
+        line-height:1.6;
+        margin-bottom:10px;
+    }
+
+    .cookie-img{
+        width:350px;
+        border-radius:10px;
+    }
+
+    /* CARDS */
+    .cards{
+        display:flex;
+        justify-content:center;
+        gap:20px;
+        padding:40px;
+    }
+
+    .card{
+        background:white;
+        padding:20px;
+        width:220px;
+        border-radius:12px;
+        text-align:center;
+        box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .card h3{
+        font-size:14px;
+        margin:10px 0;
+    }
+
+    .card p{
+        font-size:12px;
+        color:#6b5a4d;
+    }
+
+    /* FOOTER NOTE */
+    .footer-note{
+        text-align:center;
+        padding:30px;
+        font-size:14px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        🍪 cantinho do cookie
+    </div>
+
+     <nav>
+  <a href="inicio02.html">Início</a>
+  <a href="cardapio.html">Cardápio</a>
+  <a href="Sobrenós.html">Sobre nós</a>
+  <a href="Espaçofilme.html">Espaço para filmes</a>
+  <a href="Contato.html">Contato</a>
+ </nav>
+
+   <div></div>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h4>NOSSA HISTÓRIA</h4>
+        <h1>Tudo começou no nosso <span>cantinho.</span> ♥</h1>
+
+        <p>
+            O Cantinho do Cookie nasceu de um amor simples: o amor por cookies e por momentos que aquecem o coração.
+        </p>
+
+        <p>
+            Começamos de forma artesanal, em uma cozinha pequena, com ingredientes de qualidade e muito carinho em cada receita.
+        </p>
+
+        <p>
+            Mais que cookies, queremos entregar felicidade em cada mordida.
+        </p>
+
+        <p style="color:#fcb3ad;">Seja muito bem-vindo ao nosso cantinho! ♥</p>
+    </div>
+
+    <img class="cookie-img" src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35" alt="cookie">
+
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>💛 Feito com amor</h3>
+        <p>Cada cookie é feito à mão, com carinho em cada detalhe.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌿 Ingredientes de qualidade</h3>
+        <p>Selecionamos apenas os melhores ingredientes para garantir sabor e qualidade.</p>
+    </div>
+
+    <div class="card">
+        <h3>😊 Momentos que conectam</h3>
+        <p>Mais que um cookie, queremos trazer parte dos melhores momentos.</p>
+    </div>
+
+</section>
+
+<div class="footer-note">
+    🍪 Obrigada por apoiar o que fazemos! ♥
+</div>
+
+</body>
+</html>

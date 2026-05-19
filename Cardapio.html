@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Produtos - Cantinho do Cookie</title>
+<title>Cantinho do Cookie</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5e6d3;
+    color: #5a3e2b;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6e3e3;
+}
+
+/* MENU */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #fcb3ad;
+}
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    position:relative;
+    padding-bottom:8px;
+}
+
+/* barrinha */
+nav a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#ff6f91;
+    transition:0.3s;
+}
+
+/* animação ao passar o mouse */
+nav a:hover::after{
+    width:100%;
+}
+
+/* página ativa */
+nav a.ativo{
+    color:#ff6f91;
+}
+
+nav a.ativo::after{
+    width:100%;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav a:hover {
+    border-bottom: 2px solid #d8a48f;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 100px 100px 100px 100px;
+    background-image:url(img/CooDoBreno.webp);
+    position:relative;
+    left:10px;
+    background-repeat:  repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* TÍTULO */
+.hero h1 {
+    font-size: 70px;
+    color: #f1eada;
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+.hero p {
+    color: #f1eada;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* BOTÃO */
+.botao {
+    background: #fcb3ad;
+    color: rgb(253, 253, 253);
+    padding: 15px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+
+  h1 {
+    text-align: center;
+    margin: 40px 0;
+    font-family:Georgia, 'Times New Roman', Times, serif
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+  }
+
+  .card {
+    background-color: #f6e3e3;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .card h2 {
+    margin: 15px 0 5px;
+  }
+
+  .card p {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .preco {
+    font-weight: bold;
+    margin: 10px 0;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    background-color: #fcb3ad;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+   
+  }
+
+  .btn:hover {
+    background-color: #6f472d;
+  }
+
+  summary{
+    list-style: none;
+  }
+</style>
+
+</head>
+<body>
+  <header>
+    
+    <div class="logo">
+        🍪 cantinho do cookie
+    </div>
+<nav>
+  <a href="inicio02.html">Início</a>
+  <a href="cardapio.html">Cardápio</a>
+  <a href="sobrenós.html">Sobre nós</a>
+  <a href="Espaçofilme.html">Espaço para filmes</a>
+  <a href="Contato.html">Contato</a>
+ </nav>
+</header>
+
+<h1>Todos os sabores</h1 width="100px"> 
+
+<div class="container">
+
+  <div class="card">
+    <img src="img projeto/tradicional.jpg">
+    <h2>Tradicional</h2>
+    <div class="preco">R$ 8,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie tradicional é simples, mas um dos mais conhecidos, com seu delicioso recheio de chocolate. Feito com farinha, manteiga, açúcar e ovos, tem uma massa macia por dentro e levemente crocante por fora, se destacando com suas gotas de chocolate.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/duplo chocolate 1.jpg">
+    <h2>Duplo Chocolate</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de chocolate duplo é intenso e cheio de sabor, perfeito para quem ama chocolate, feito com ingredientes como farinha, manteiga, açúcar e cacau, tem uma textura macia por dentro e levemente crocante por fora. As gotas de chocolate derretem no forno, criando pedaços cremosos e marcantes, garantindo uma experiência ainda mais chocolatuda.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/chocolate branco1.jpg">
+    <h2>Chocolate Branco</h2>
+    <div class="preco">R$ 12,00</div>
+    <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de chocolate branco é suave e delicado, perfeito para quem prefere um sabor mais doce e cremoso. Feito com farinha, manteiga, açúcar e ovos, tem massa macia por dentro e levemente crocante por fora. O destaque fica para as gotas de chocolate branco, que derretem levemente no forno, criando pedaços cremosos e doces que deixam cada mordida ainda mais especial.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/confete.jpg">
+    <h2>Confete</h2>
+    <div class="preco">R$ 8,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de confete é divertido e cheio de cor, perfeito para quem gosta de algo mais doce e diferente. Feito com farinha, manteiga, açúcar e ovos, tem massa macia por dentro e levemente crocante por fora. O destaque são os confetes coloridos, que trazem crocância e um toque especial, além do recheio cremoso que surpreende a cada mordida, deixando o cookie ainda mais gostoso e irresistível.</p>
+    </details>
+  </div>
+
+  <div class="container">
+
+     <div class="card">
+    <img src="img projeto/maça caramelizada.jpg">
+    <h2>Maça Caramelizada</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de maçã caramelizada é suave e saboroso, com um leve toque frutado. Tem massa macia por dentro e crocante por fora, com pedaços de maçã que deixam tudo mais especial. O recheio é cremoso, com sabor de caramelo, combinando perfeitamente e deixando cada mordida ainda mais gostosa.</p>
+    </details>
+  </div>
+    
+   <div class="card">
+    <img src="img projeto/pistache1.jpg">
+    <h2>Pistache</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de pistache é sofisticado e cheio de sabor, com um toque levemente amanteigado e marcante. Tem massa macia por dentro e levemente crocante por fora, com pedaços de pistache que trazem textura e um sabor único.</p>
+    </details>
+  </div>
+
+   <div class="card">
+    <img src="img projeto/frutas vermelhas.jpg">
+    <h2>Frutas Vermelhas</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de frutas vermelhas é leve e equilibrado, com um toque levemente ácido que combina com o doce da massa,tem textura macia por dentro e crocante por fora, com pedaços de frutas vermelhas que trazem frescor e sabor, o recheio é cremoso, com notas adocicadas e levemente ácidas.</p>
+    </details>
+  </div>
+
+   <div class="card">
+    <img src="img projeto/biscoff.jpg">
+    <h2>Biscoff</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de Biscoff é intenso e super aromático, com sabor marcante de caramelo e especiarias. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, feito com creme de Biscoff, trazendo ainda mais sabor ao cookie.</p>
+    </details>
+  </div>
+
+  </div>
+
+  <div class="container">
+
+     <div class="card">
+    <img src="img projeto/amendoas.jpg">
+    <h2>Castanha</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de castanha é marcante e equilibrado, com um sabor levemente tostado. Tem massa macia por dentro e levemente crocante por fora, com pedaços de castanha que trazem textura. O recheio é cremoso, com sabor suave de castanha, combinando perfeitamente com a massa.</p>
+    </details>
+  </div>
+
+   <div class="card">
+    <img src="img projeto/kinder bueno.jpg">
+    <h2>Kinder Bueno</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de Kinder Bueno é doce e cremoso, com um sabor marcante de chocolate e avelã. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, inspirado no Kinder Bueno, com notas de avelã e chocolate que deixam o cookie ainda mais especial.</p>
+    </details>
+  </div>
+
+   <div class="card">
+    <img src="img projeto/oreo.jpg">
+    <h2>Oreo</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de Oreo é doce e marcante, com o sabor clássico do biscoito de chocolate. Tem massa macia por dentro e levemente crocante por fora, com pedaços de Oreo que trazem textura. O recheio é cremoso, com sabor de baunilha, combinando com o chocolate e deixando o cookie bem equilibrado.</p>
+    </details>
+  </div>
+
+   <div class="card">
+    <img src="img projeto/cookies e cream.jpg">
+    <h2>Cookies & Cream</h2>
+    <div class="preco">R$12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie cookies & cream é doce e equilibrado, com o clássico sabor de chocolate e creme. Tem massa macia por dentro e levemente crocante por fora, com pedaços de biscoito que trazem textura. O recheio é cremoso, com sabor suave de creme, combinando perfeitamente com o chocolate.</p>
+    </details>
+  </div>
+ </div>
+
+ <div class="container">
+
+     <div class="card">
+    <img src="img projeto/ninho e nutella.jpg">
+    <h2>Ninho e Nutella</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de Ninho com Nutella é doce e cremoso, com a combinação clássica de leite em pó e chocolate com avelã. Tem massa macia por dentro e levemente crocante por fora. O recheio mistura o sabor suave do Ninho com a cremosidade da Nutella, criando um contraste equilibrado e marcante.</p>
+    </details>
+   
+  </div>
+
+     <div class="card">
+    <img src="img projeto/nutella.jpg">
+    <h2>Nutella</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p> O cookie de Nutella é doce e intenso, com o sabor marcante de chocolate com avelã. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, feito com Nutella, trazendo ainda mais sabor ao cookie.</p>
+    </details>
+   
+  </div>
+
+    <div class="card">
+    <img src="img projeto/caramelo salgado.jpg">
+    <h2>Caramelo Salgado</h2>
+    <div class="preco">R$ 15,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de caramelo salgado é doce e equilibrado, com um leve toque de sal que realça o sabor. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com sabor de caramelo e um toque salgado, trazendo contraste e deixando o cookie mais marcante.</p>
+    </details>
+   
+  </div>
+
+    <div class="card">
+    <img src="img projeto/cafe1.webp">
+    <h2>Café</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de café é marcante e aromático, com o sabor intenso do café. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com sabor de café, deixando o cookie equilibrado e cheio de personalidade.</p>
+    </details>
+   
+  </div>
+</div>
+
+ <div class="container">
+      <div class="card">
+    <img src="img projeto/red velvet.jpg">
+    <h2>Red Velvet</h2>
+    <div class="preco">R$ 12,00</div>
+      <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie red velvet é suave e levemente achocolatado, com sua cor vermelha característica. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, inspirado no cream cheese, combinando perfeitamente com o sabor delicado do cookie.</p>
+    </details>
+  </div>
+
+    <div class="card">
+    <img src="img projeto/doce de leite.jpg">
+    <h2>Doce de leite</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de doce de leite é doce e marcante, com sabor clássico e aconchegante. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, feito com doce de leite, trazendo ainda mais destaque ao sabor.</p>
+    </details>
+  </div>
+
+    <div class="card">
+    <img src="img projeto/limão.jpg">
+    <h2>Limão</h2>
+    <div class="preco">R$ 12,00</div>
+     <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de limão é leve e refrescante, com um toque cítrico que equilibra o doce. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com sabor de limão, trazendo frescor e deixando o cookie bem equilibrado.</p>
+    </details>
+   
+  </div>
+
+    <div class="card">
+    <img src="img projeto/duplo chocolate.jpg">
+    <h2>Triplo Chocolate</h2>
+    <div class="preco">R$ 12,00</div>
+    <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de chocolate triplo é intenso e cheio de sabor, perfeito para quem ama chocolate. Feito com massa de chocolate, ele ainda leva pedaços de chocolate ao leite, meio amargo e branco. Tem textura macia por dentro e levemente crocante por fora. O recheio é cremoso, com bastante chocolate, deixando o cookie ainda mais marcante.</p>
+    </details>
+  </div>
+ </div>
+
+ <div class="container">
+      <div class="card">
+    <img src="img projeto/amargo.jpg">
+    <h2>Chocolate amargo</h2>
+    <div class="preco">R$ 12,00</div>
+      <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de chocolate amargo é intenso e menos doce, com sabor forte de cacau. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com chocolate amargo, trazendo um contraste mais equilibrado ao cookie.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/matcha.jpg">
+    <h2>Matcha</h2>
+    <div class="preco">R$ 15,00</div>
+      <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de matcha é delicado e diferente, com um sabor levemente herbal e marcante. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com sabor de matcha, trazendo um toque suave e equilibrado ao cookie.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/brownie 1.jpg">
+    <h2>Brownie</h2>
+    <div class="preco">R$ 15,00</div>
+      <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie brownie é intenso e bem achocolatado, inspirado no sabor clássico do brownie. Tem massa mais densa e macia por dentro, com leve crocância por fora. O recheio é cremoso, com bastante chocolate, destacando ainda mais o sabor do cookie.</p>
+    </details>
+  </div>
+
+  <div class="card">
+    <img src="img projeto/morango1.jpg">
+    <h2>Morango</h2>
+    <div class="preco">R$ 12,00</div>
+      <details>
+    <summary>
+        <h3 class="btn">Ver Detalhes</h3>
+    </summary>
+       <p>O cookie de morango é suave e levemente adocicado, com um toque frutado delicado. Tem massa macia por dentro e levemente crocante por fora. O recheio é cremoso, com sabor de morango, trazendo um frescor leve ao cookie.</p>
+    </details>
+  </div>
+  <footer>
+    © 2026 Cantinho do Cookie • Feito com muito amor e carinho 🍪
+</footer>
+
+</body>
+</html>

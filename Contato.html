@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contato - O Cantinho do Cookie</title>
+</head>
+<style>
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    position:relative;
+    padding-bottom:8px;
+}
+
+/* barrinha */
+nav a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#ff6f91;
+    transition:0.3s;
+}
+
+/* animação ao passar o mouse */
+nav a:hover::after{
+    width:100%;
+}
+
+/* página ativa */
+nav a.ativo{
+    color:#ff6f91;
+}
+
+nav a.ativo::after{
+    width:100%;
+}
+</style>
+<body style="margin:0; font-family:Arial, sans-serif; background:linear-gradient(to bottom, #f6e3e3, #f6f0ea);">
+
+
+<header style="background-color:#fcb3ad; padding:20px; text-align:center; color:white;">
+    <h1>🍪 O Cantinho do Cookie</h1>
+</header>
+
+
+<nav style="display:flex; justify-content:center; gap:30px; background:#f1ccc8; padding:15px;">
+    <a href="inicio02.html" style="color:white; text-decoration:none;">Início</a>
+    <a href="Cardapio.html" style="color:white; text-decoration:none;">Cardápio</a>
+    <a href="Espaçofilme.html" style="color:white; text-decoration:none;">Espaço Filmes</a>
+    <a href="Contato.html" style="color:white; text-decoration:none;">Contato</a>
+</nav>
+
+
+<section style="padding:50px; text-align:center;">
+
+    <h2 style="color:#3e2723; font-size:35px;">Fale Conosco</h2>
+    <p>Tem alguma dúvida ou quer fazer uma reserva? Entre em contato com a gente!</p>
+
+    
+    <div style="background:white; max-width:500px; margin:30px auto; padding:30px; border-radius:20px; box-shadow:0 6px 15px rgba(0,0,0,0.2);">
+
+        <form>
+
+            <input type="text" placeholder="Seu nome" required
+            style="width:100%; padding:12px; margin:10px 0; border-radius:10px; border:1px solid #ccc;">
+
+            <input type="email" placeholder="Seu email" required
+            style="width:100%; padding:12px; margin:10px 0; border-radius:10px; border:1px solid #ccc;">
+
+            <textarea placeholder="Sua mensagem" rows="4" required
+            style="width:100%; padding:12px; margin:10px 0; border-radius:10px; border:1px solid #ccc;"></textarea>
+
+            <button type="submit"
+            style="background:#3b2a1f color:white; border:none; padding:12px 25px; border-radius:10px; cursor:pointer;">
+            Enviar Mensagem
+            </button>
+
+        </form>
+
+    </div>
+
+    
+    <div style="margin-top:40px;">
+        <p><b>Email:</b> contato@ocantinhodocookie.com.br</p>
+        <p><b>Telefone:</b> (11) 99999-9999</p>
+        <p><b>Endereço:</b> Rua do Sabor, 123 – Santa Cruz do Rio Pardo – SP</p>
+    </div>
+
+</section>
+
+
+<footer style="background:#fcb3ad; color:white; text-align:center; padding:20px;">
+    <p>© 2026 O Cantinho do Cookie</p>
+</footer>
+
+</body>
+</html>

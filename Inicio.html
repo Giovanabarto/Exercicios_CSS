@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cantinho do Cookie</title>
+
+<style>
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #06f048;
+}
+
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 60px;
+background: #fcb3ad;
+}
+
+.logo {
+font-size: 28px;
+font-weight: bold;
+color: #f6e3e3;
+}
+
+nav a {
+margin: 0 15px;
+text-decoration: none;
+color: #f6e3e3;
+font-weight: 500;
+}
+
+nav a:hover {
+border-bottom: 2px solid #d8a48f;
+}
+
+
+.hero {
+position: relative;
+text-align: center;
+padding: 200px 200px 200px 200px;
+background-image:url(img/tradicional\ \(fundo\).webp);
+position:relative;
+background-repeat:  repeat;
+background-position: center;
+background-size: cover;
+}
+
+
+.hero h1 {
+font-size: 70px;
+color: #f6e3e3;
+margin-bottom: 20px;
+}
+
+
+.hero p {
+color: #f6e3e3;;
+font-size: 18px;
+margin-bottom: 30px;
+}
+
+
+.botao {
+background: #fcb3ad;
+color: #f6e3e3;
+padding: 15px 30px;
+border-radius: 25px;
+text-decoration: none;
+}
+
+.cookie {
+position: absolute;
+width: 180px;
+}
+
+
+.c1 { top: 20px; left: 20px; }
+.c2 { top: 40px; right: 40px; }
+.c3 { bottom: 20px; left: 40px; }
+.c4 { bottom: 20px; right: 40px; }
+
+
+
+
+
+.banner{
+width: 100%;
+background: #f6e3e3;
+;
+padding: 70px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.texto{
+width: 55%;
+z-index: 2;
+}
+
+.texto h1{
+font-size: 75px;
+line-height: 85px;
+color: #000;
+font-weight: 800;
+margin-bottom: 25px;
+}
+
+.texto p{
+font-size: 22px;
+color: #000;
+max-width: 700px;
+line-height: 35px;
+margin-bottom: 40px;
+}
+
+.botoes{
+display: flex;
+gap: 25px;
+}
+
+.btn1{
+padding: 18px 40px;
+border: 2px solid #3b0f2d;
+border-radius: 50px;
+background: transparent;
+color: #000;
+font-size: 22px;
+font-weight: 600;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.btn1:hover{
+background: #3b0f2d;
+color: #050505;
+}
+
+.btn2{
+padding: 18px 50px;
+border: none;
+border-radius: 50px;
+background: #3b0f2d;
+color: #ff6fd8;
+font-size: 22px;
+font-weight: 600;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.btn2:hover{
+transform: scale(1.05);
+}
+
+.texto{
+    width: 100%;
+}
+
+.texto h1{
+    font-size: 50px;
+    line-height: 60px;
+}
+
+.texto p{
+    font-size: 18px;
+    line-height: 30px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.botoes{
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.imagem img{
+    position: relative;
+    left: -100px; 
+}
+
+.imagem2 img{
+
+}
+
+</style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Cantinho do Cookie</div>
+        <nav>
+            <a href="inicio.html">Início</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="sobrenós.html">Sobre nós</a>
+            <a href="Espaçofilme.html">Espaço para filmes</a>
+            <a href="Contato.html">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="" class="cookie c1">
+            <img src="" class="cookie c2">
+            <img src="" class="cookie c3">
+            <img src="" class="cookie c4">
+            <h1>Cantinho do Cookie</h1>
+          
+            <a href="#" class="botao">Cookies da Semana</a>
+        </section>
+
+
+        <!--Brownie 1-->
+        <section class="banner">
+            <div class="texto">
+                <h1>
+                    Biscoito de Massa de Bolo
+                </h1>
+                <p>
+                    Um clássico biscoito fofinho feito com massa de bolo,
+                    coberto com glacê de cream cheese também feito com
+                    massa de bolo e uma pitada de confeitos.
+                </p>
+            </div>  
+            <div class="imagem">
+             <img src="img projeto/bolinhas-removebg-preview.png" alt="Cookie">
+            </div>
+        </section>
+
+
+        <!--Brownie 2-->
+        <section class="banner">
+
+            <div class="imagem">
+                <img src="img projeto/brownie_rosa-removebg-preview.png" alt="Cookie">
+            </div>
+
+            <div class="texto">
+                <h1>
+                    Biscoito de Açucar Rosa
+                </h1>
+                <p>
+                    Um clássico biscoito de amêndoa com açucar, coberto com uma camada sedosa
+                    de glacê rosa de amêndoa.
+                </p>
+            </div>  
+    
+        </section>
+         <!--Brownie 3-->
+        <section class="banner">
+            <div class="texto">
+                <h1>
+                    Biscoito de Cookies & Cream
+                </h1>
+                <p>
+                    Um clássico cookie e Cookie & Cream coberto com um suave glacê
+                    de cream cheese com baunilha e finalizado com migalhas de cookie & cream.
+                </p>
+            </div>  
+            <div class="imagem">
+             <img src="img projeto/cookies_e_cream_1-removebg-preview.png" alt="Cookie">
+            </div>
+        </section>
+       
+               <!--Brownie 4-->
+        <section class="banner">
+
+            <div class="imagem">
+                <img src="img projeto/geleia-removebg-preview.png"Cookie">
+            </div>
+
+            <div class="texto">
+                <h1>
+                    Biscoito de Geleia Vermelha
+                </h1>
+                <p>
+                    Um clássico biscoito feito com massa de bolo, coberto com uma camada de geleia de 
+                    frutas vermelhas, com glacê branco de amêndoas.
+                   
+                </p>
+            </div>  
+
+        </section>
+         <!--Brownie 5-->
+        <section class="banner">
+            <div class="texto">
+                <h1>
+                    Biscoito de paçoca
+                </h1>
+                <p>
+                    Um clássico cookie com uma fofinha massa branca, com glacê de doce de leite
+                    e decorado com uma farofa de paçoca.
+    
+                </p>
+            </div>  
+            <div class="imagem">
+             <img src="img projeto/paçoca-removebg-preview.png"Cookie">
+            </div>
+
+      
+
+        </section>
+
+        
+               <!--Brownie 6-->
+        <section class="banner">
+
+            <div class="imagem">
+                <img src="img projeto/geleia_amarela-removebg-preview.png"Cookie">
+            </div>
+
+            <div class="texto">
+                <h1>
+                    Biscoito de Geleia de Limão 
+                </h1>
+                <p>
+                    Um clássico biscoito feito com massa de bolo, coberto com uma camada bem ganerosa de geleia
+                    de limão siciliano, finalizado com açucar mascavo.
+                   
+                </p>
+            </div>  
+
+        </section>
+    </main>
+</body>
+</html>
